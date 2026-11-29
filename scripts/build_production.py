@@ -101,12 +101,12 @@ def generate_production_routing_and_headers():
     else:
         raise FileNotFoundError("Missing master sitemap.xml in repository root!")
 
-    # 3. AI Search Grounding Files: llms.txt and llms-full.txt
-    for llm_file in ["llms.txt", "llms-full.txt"]:
-        src_llm = ROOT / llm_file
-        if src_llm.exists():
-            shutil.copy2(src_llm, DIST_PRODUCTION / llm_file)
-            print(f"✓ Copied AI search grounding asset: {llm_file}")
+    # 3. AI Search Grounding Files & IndexNow Key
+    for meta_file in ["llms.txt", "llms-full.txt", "ecocaregh7b9a2c4e8f1.txt"]:
+        src_file = ROOT / meta_file
+        if src_file.exists():
+            shutil.copy2(src_file, DIST_PRODUCTION / meta_file)
+            print(f"✓ Copied search & discovery asset: {meta_file}")
 
     # 4. Production _headers: Standard security headers + asset caching (NO noindex)
     headers_content = """/*
@@ -172,11 +172,13 @@ def verify_production_build():
     if "<loc>https://ecocaregh.com/</loc>" not in sitemap:
         raise AssertionError("Production sitemap.xml missing root canonical URL!")
 
-    # Ensure AI search grounding files exist
+    # Ensure AI search grounding files & IndexNow exist
     if not (DIST_PRODUCTION / "llms.txt").exists():
         raise AssertionError("Production build missing llms.txt!")
     if not (DIST_PRODUCTION / "llms-full.txt").exists():
         raise AssertionError("Production build missing llms-full.txt!")
+    if not (DIST_PRODUCTION / "ecocaregh7b9a2c4e8f1.txt").exists():
+        raise AssertionError("Production build missing IndexNow key file!")
 
     # Ensure forms are intact in HTML
     contact_html = (DIST_PRODUCTION / "contact.html").read_text(encoding="utf-8")
