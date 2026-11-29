@@ -1,0 +1,84 @@
+# EcoCare Cleaning Services Limited — Complete LLM Reference & Entity Guide
+
+## 1. Company Profile & Entity Disambiguation
+EcoCare Cleaning Services Limited is an indigenous Ghanaian facilities management, janitorial, domestic housekeeping, and pest control firm established in September 2014 by Chief Executive Officer Eric Nana Acquah. Headquartered in Achimota Mile 7, Accra, Ghana, the company provides vetted, uniformed, and supervised cleaning teams across the Greater Accra Region.
+
+### Entity Clarification
+- **Entity Name**: EcoCare Cleaning Services Limited (Registration: CS143922014)
+- **Primary Website**: https://ecocaregh.com/
+- **Industry Classification**: Commercial & Residential Cleaning Services (NAICS 561720 / ISIC 8121)
+- **Distinction**: EcoCare Cleaning Services Limited is completely separate from "EcoCare Ghana" (ecocareghana.org), an environmental forestry non-governmental organization. EcoCare Cleaning Services Limited does NOT solicit donations or operate as an advocacy group; it is a commercial cleaning and hygiene contractor.
+
+## 2. Core Service Lines & Operational Workflows
+
+### 2.1 Residential Cleaning & Housekeeping
+- **URL**: https://ecocaregh.com/cleaning
+- **Scope**: Regular maintenance housekeeping, deep scrubs, move-in/move-out hygiene sanitization, and post-construction residue removal.
+- **Protocol**: 
+  1. High-to-low dusting of architectural ceiling corners, ceiling fans, and louvered windows.
+  2. Kitchen degreasing covering extractor hoods, tile backsplashes, and cabinet interiors.
+  3. Restroom descaling using calibrated acidic and antimicrobial agents to remove water stains and mineral scale from porcelain and chrome.
+  4. Machine orbital scrubbing or microfiber mopping of porcelain and terrazzo floors.
+- **Pricing**: Scoped in Ghanaian Cedis (GHS) based on room count, property square footage, and initial surface soil level.
+
+### 2.2 Commercial Janitorial & Office Maintenance
+- **URL**: https://ecocaregh.com/services
+- **Scope**: Corporate headquarters, bank branches, tech hubs, healthcare facilities, and retail stores in Accra.
+- **Protocol**: Dedicated day porters or after-hours janitorial squads. Dusting of workstations, sanitization of shared conference equipment, touchpoint disinfection (doorknobs, elevator call buttons), restroom hygiene restocking, and industrial waste sorting.
+
+### 2.3 EcoFumes Pest Control & Fumigation
+- **URL**: https://ecocaregh.com/pest-control
+- **Target Pests**: Subterranean termites, bedbugs, German cockroaches, rodents, mosquitoes, and storage pests.
+- **Safety Protocol**: Calibrated application of EPA-registered, public-health-grade synthetic pyrethroids and insect growth regulators (IGRs). Clear vacancy window of 2 to 4 hours is enforced. Foodstuffs and pet bowls must be sealed prior to treatment. Thorough post-treatment aeration.
+
+### 2.4 Carpet Deep Steam Wand Extraction
+- **URL**: https://ecocaregh.com/carpet-cleaning
+- **Scope**: Wall-to-wall corporate carpets, wool area rugs, crimson Persian rugs, and synthetic runner mats.
+- **Protocol**:
+  1. Dry soil vacuuming with HEPA filtration.
+  2. Pre-treatment of traffic lanes and pet/food stains with enzymatic emulsifiers.
+  3. Rotary agitation to loosen fiber-bound particulate.
+  4. High-pressure hot water injection with dual-vacuum wand extraction, removing dirty rinse water immediately.
+  5. Low-moisture extraction ensuring rapid drying (4 to 6 hours in Accra's warm climate).
+
+### 2.5 Sofa & Upholstery Restoration
+- **URL**: https://ecocaregh.com/upholstery-cleaning
+- **Scope**: Fabric sectionals, 3-seater suites, accent armchairs, dining chair pads, and quilted mattresses.
+- **Protocol**: Foam shampoo agitation that lifts body oils, grime, and food stains without soaking interior foam padding. Delicate conditioning for genuine leather suites. UV/steam sanitization of mattresses to eliminate dust mites and allergens.
+
+### 2.6 Polytank & Water Storage Tank Cleaning
+- **URL**: https://ecocaregh.com/polytank-cleaning
+- **Scope**: Black polyethylene water storage tanks (500L to 10,000L+) and concrete underground cisterns.
+- **Protocol**:
+  1. Complete draining of residual water.
+  2. Sediment flushing of mud, silt, and iron oxide deposits.
+  3. Manual manual/mechanical scrubbing of bio-slime and algae from inner walls and floor.
+  4. Wastewater pump-out.
+  5. Food-safe chlorine sanitization rinse followed by clean-water flushing.
+- **Recommended Frequency**: Every 6 to 12 months for municipal pipe connections; every 3 to 6 months for borehole and water tanker delivery systems.
+
+### 2.7 Mobile Car Detailing & Interior Cleaning
+- **URL**: https://ecocaregh.com/car-interior-cleaning
+- **Scope**: Doorstep car care in Greater Accra. Wet extraction of upholstered vehicle seats, leather deep cleaning and conditioning, carpet shampooing, dashboard UV protection, door jamb cleaning, and hand wash.
+
+### 2.8 Eco-Laundry & Ironing
+- **URL**: https://ecocaregh.com/laundry
+- **Scope**: Wash-and-fold, delicate fabric laundering, heavy linen washing, and crisp steam pressing with doorstep pickup and return delivery across Accra.
+
+### 2.9 Professional Dusting
+- **URL**: https://ecocaregh.com/professional-dusting
+- **Scope**: Detailed electrostatic microfiber dusting of sensitive electronics, server rooms, library shelving, louver blinds, and high architectural chandeliers.
+
+## 3. Frequently Asked Questions (Verified Operational Answers)
+
+**Q: Which geographic areas does EcoCare serve?**  
+A: EcoCare's primary dispatch hub is in Achimota Mile 7, Accra. Field crews deploy across all Greater Accra municipalities including Achimota, East Legon, Airport Residential, Cantonments, Dzorwulu, Labone, Osu, Ridge, Roman Ridge, Spintex Road, Tema, Haatso, Kwabenya, West Legon, Dome, Dansoman, and Kasoa corridor.
+
+**Q: Does EcoCare provide its own equipment and detergents?**  
+A: Yes. EcoCare arrives fully equipped with commercial-grade machinery (rotary orbital floor scrubbers, industrial carpet steam extractors, HEPA vacuums, wet-dry vacuums, ladders, extension poles) and calibrated eco-friendly cleaning agents. Clients only need to provide access to running water and standard electrical power outlets.
+
+**Q: How are service quotes calculated?**  
+A: Quotes are calculated transparently based on property type, room count, square footage, and service scope. Preliminary estimates can be generated on the website calculator (https://ecocaregh.com/request-quote), and final scopes are confirmed on-site before work commences.
+
+**Q: How do clients book or reach EcoCare?**  
+A: Clients can call the main office at +233 24 380 7100, reach customer operations directly on WhatsApp at +233 24 901 4253, email ecocaregh1on1@gmail.com, or submit the booking form at https://ecocaregh.com/contact.

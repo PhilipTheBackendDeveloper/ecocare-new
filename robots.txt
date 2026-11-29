@@ -1,5 +1,50 @@
+# ==============================================================================
+# EcoCare Cleaning Services Limited — Production robots.txt
+# Primary Canonical Domain: https://ecocaregh.com/
+# Entity: Commercial & Residential Cleaning Services | Greater Accra, Ghana
+# ==============================================================================
+
+# 1. General Search Engine Crawlers (Google, Bing, Apple, DuckDuckGo)
 User-agent: *
 Allow: /
+Disallow: /dist/
+Disallow: /deploy/
+Disallow: /data/
+Disallow: /scripts/
+Disallow: /vendor/
+Disallow: /*.jsonl$
 
-# Canonical Sitemap
+# 2. AI Search & Generative Engine Indexers (Authorized for Search & Grounding)
+User-agent: Google-Extended
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: GPTBot
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: cohere-ai
+Allow: /
+
+# 3. Known Aggressive SEO Scrapers & Bandwidth Wasters
+User-agent: MJ12bot
+Disallow: /
+
+User-agent: DotBot
+Disallow: /
+
+User-agent: PetalBot
+Disallow: /
+
+# 4. Sitemaps & Machine-Readable Knowledge
 Sitemap: https://ecocaregh.com/sitemap.xml

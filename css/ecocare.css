@@ -1985,3 +1985,45 @@ body.mobile-menu-open #scrollUp,
 .ecocare-booking-receipt .btn:hover {
   transform: translateY(-2px);
 }
+
+/*------------------------------------------------------------------
+  EcoCare Floating WhatsApp Quick-Connect Widget
+  High-visibility, accessible conversion launcher for Greater Accra
+------------------------------------------------------------------*/
+.ecocare-whatsapp-float {
+  position: fixed;
+  bottom: 24px;
+  left: 24px;
+  width: 58px;
+  height: 58px;
+  background-color: #25d366;
+  color: #ffffff !important;
+  border-radius: 50%;
+  text-align: center;
+  font-size: 32px;
+  box-shadow: 0 4px 16px rgba(37, 211, 102, 0.45);
+  z-index: 99999;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+  text-decoration: none;
+}
+
+.ecocare-whatsapp-float:hover,
+.ecocare-whatsapp-float:focus {
+  background-color: #20ba5a;
+  color: #ffffff !important;
+  transform: scale(1.08) translateY(-2px);
+  box-shadow: 0 8px 24px rgba(37, 211, 102, 0.6);
+}
+
+@media (max-width: 576px) {
+  .ecocare-whatsapp-float {
+    bottom: 18px;
+    left: 18px;
+    width: 52px;
+    height: 52px;
+    font-size: 28px;
+  }
+}
