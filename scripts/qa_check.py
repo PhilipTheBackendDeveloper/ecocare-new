@@ -130,12 +130,12 @@ def check_file(filepath, is_deprecated=False):
         if naked_hash_links:
             file_warnings.append(f"Found {len(naked_hash_links)} bare href='#' placeholder link(s)")
 
-    # EcoCare brand presence (canonical pages only)
+    # Ecocare brand presence (canonical pages only)
     if not is_deprecated:
-        if REAL_BRAND not in content:
-            file_issues.append(f"EcoCare brand name not found")
+        if "Ecocare" not in content and "EcoCare" not in content:
+            file_issues.append(f"Ecocare brand name not found")
         else:
-            file_passes.append("EcoCare brand present")
+            file_passes.append("Ecocare brand present")
 
         if REAL_EMAIL in content:
             file_passes.append("Real email present")

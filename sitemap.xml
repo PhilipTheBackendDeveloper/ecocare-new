@@ -1,110 +1,177 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://ecocaregh.com/</loc>
-    <lastmod>2026-11-09</lastmod>
-    <changefreq>daily</changefreq>
+    <lastmod>2026-11-29</lastmod>
+    <changefreq>weekly</changefreq>
     <priority>1.0</priority>
+    <image:image>
+      <image:loc>https://ecocaregh.com/img/figure/figure5.png</image:loc>
+      <image:title>Ecocare Professional Cleaning Specialists in Greater Accra</image:title>
+      <image:caption>Vetted and uniformed Ecocare cleaning staff in emerald green attire</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://ecocaregh.com/img/slider/hero-video-poster.jpg</image:loc>
+      <image:title>Ecocare Cleaning Services Headquarters &amp; Operations in Accra</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://ecocaregh.com/about</loc>
-    <lastmod>2026-11-09</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
+    <priority>0.85</priority>
+    <image:image>
+      <image:loc>https://ecocaregh.com/img/figure/about1.jpg</image:loc>
+      <image:title>Ecocare Cleaning Operations Supervisor</image:title>
+      <image:caption>Professional Ecocare cleaning supervisor in Accra, Ghana</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://ecocaregh.com/img/team/eric-nana-acquah.jpg</image:loc>
+      <image:title>Eric Nana Acquah - CEO and Founder of Ecocare Cleaning Services</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://ecocaregh.com/img/team/margaret-owusua-acquah.jpg</image:loc>
+      <image:title>Margaret Owusua Acquah - Administrative Accountant</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://ecocaregh.com/img/team/ecocare-team.jpg</image:loc>
+      <image:title>The Ecocare Cleaning and Operations Team</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://ecocaregh.com/services</loc>
-    <lastmod>2026-11-09</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://ecocaregh.com/img/services/commercial-cleaning.jpg</image:loc>
+      <image:title>Corporate Office Janitorial &amp; Commercial Cleaning in Accra</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://ecocaregh.com/img/services/residential-cleaning.jpg</image:loc>
+      <image:title>Residential Housekeeping and Deep Cleaning Services</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://ecocaregh.com/cleaning</loc>
-    <lastmod>2026-11-09</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
+    <image:image>
+      <image:loc>https://ecocaregh.com/img/services/residential-cleaning.jpg</image:loc>
+      <image:title>EcoClean Residential &amp; Commercial Janitorial Cleaning</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://ecocaregh.com/laundry</loc>
-    <lastmod>2026-11-09</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
+    <image:image>
+      <image:loc>https://ecocaregh.com/img/services/laundry-linen.jpg</image:loc>
+      <image:title>Eco-Laundry Doorstep Pickup and Steam Ironing in Accra</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://ecocaregh.com/pest-control</loc>
-    <lastmod>2026-11-09</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
+    <image:image>
+      <image:loc>https://ecocaregh.com/img/services/pest-control.jpg</image:loc>
+      <image:title>EcoFumes Fumigation and Pest Eradication Services</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://ecocaregh.com/carpet-cleaning</loc>
-    <lastmod>2026-11-09</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
+    <image:image>
+      <image:loc>https://ecocaregh.com/img/projects/carpet-wand-extraction.jpg</image:loc>
+      <image:title>Industrial Hot-Water Carpet Steam Extraction Wand</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://ecocaregh.com/upholstery-cleaning</loc>
-    <lastmod>2026-11-09</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
+    <image:image>
+      <image:loc>https://ecocaregh.com/img/projects/sofa-restored-patio.jpg</image:loc>
+      <image:title>Executive Fabric Sofa Restoration on Paved Terrace</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://ecocaregh.com/polytank-cleaning</loc>
-    <lastmod>2026-11-09</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
+    <image:image>
+      <image:loc>https://ecocaregh.com/img/services/polytank-cleaning.jpg</image:loc>
+      <image:title>Domestic &amp; Commercial Polytank Sludge Cleaning and Disinfection</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://ecocaregh.com/car-interior-cleaning</loc>
-    <lastmod>2026-11-09</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
+    <image:image>
+      <image:loc>https://ecocaregh.com/img/services/car-detailing.jpg</image:loc>
+      <image:title>Mobile Car Interior Shampooing &amp; Detailing in Accra</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://ecocaregh.com/professional-dusting</loc>
-    <lastmod>2026-11-09</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
+    <image:image>
+      <image:loc>https://ecocaregh.com/img/services/professional-dusting.jpg</image:loc>
+      <image:title>High-Level Architectural and Electronic Dusting Care</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://ecocaregh.com/request-quote</loc>
-    <lastmod>2026-11-09</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.85</priority>
   </url>
   <url>
     <loc>https://ecocaregh.com/faq</loc>
-    <lastmod>2026-11-09</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
+    <priority>0.75</priority>
   </url>
   <url>
     <loc>https://ecocaregh.com/contact</loc>
-    <lastmod>2026-11-09</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
+    <priority>0.85</priority>
   </url>
   <url>
     <loc>https://ecocaregh.com/projects</loc>
-    <lastmod>2026-11-09</lastmod>
+    <lastmod>2026-11-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.75</priority>
+  </url>
+  <url>
+    <loc>https://ecocaregh.com/projects/commercial-case-study</loc>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://ecocaregh.com/projects/commercial-case-study</loc>
-    <lastmod>2026-11-09</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
     <loc>https://ecocaregh.com/privacy-policy</loc>
-    <lastmod>2026-11-09</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.3</priority>
   </url>
   <url>
     <loc>https://ecocaregh.com/terms</loc>
-    <lastmod>2026-11-09</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.3</priority>
   </url>

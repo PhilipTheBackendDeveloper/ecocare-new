@@ -1,5 +1,5 @@
 /**
- * EcoCare Cleaning Services Limited — Vercel Serverless Function: Contact Inquiries
+ * Ecocare Cleaning Services Limited — Vercel Serverless Function: Contact Inquiries
  * Route: POST /api/contact
  * Validates incoming contact form data, dispatches email/notification, logs submission, and provides WhatsApp fallback.
  */
@@ -71,13 +71,13 @@ async function dispatchEmail(payload) {
     return { sent: false, reason: "No RESEND_API_KEY configured in environment" };
   }
 
-  const notificationEmail = process.env.NOTIFICATION_EMAIL || "ecocaregh1on1@gmail.com";
+  const notificationEmails = process.env.NOTIFICATION_EMAIL ? process.env.NOTIFICATION_EMAIL.split(",").map(e => e.trim()) : ["ecocaregh1on1@gmail.com", "nanaacquahconnections@yahoo.com"];
   const postData = JSON.stringify({
-    from: "EcoCare Website <onboarding@resend.dev>",
-    to: [notificationEmail],
-    subject: `New EcoCare Contact Inquiry: ${payload.subject}`,
+    from: "Ecocare Website <onboarding@resend.dev>",
+    to: notificationEmails,
+    subject: `New Ecocare Contact Inquiry: ${payload.subject}`,
     html: `
-      <h2>New Contact Inquiry Received via EcoCare Website</h2>
+      <h2>New Contact Inquiry Received via Ecocare Website</h2>
       <p><strong>Name:</strong> ${payload.name}</p>
       <p><strong>Phone:</strong> ${payload.phone || "Not provided"}</p>
       <p><strong>Email:</strong> ${payload.email || "Not provided"}</p>
@@ -157,7 +157,7 @@ module.exports = async function handler(req, res) {
       // Return 200 to mislead bot into believing submission succeeded
       return res.status(200).json({
         success: true,
-        message: "Thank you for contacting EcoCare!",
+        message: "Thank you for contacting Ecocare!",
       });
     }
 
@@ -166,7 +166,7 @@ module.exports = async function handler(req, res) {
       console.warn(`[ECOCARE-SPAM-BLOCKED] Rapid submission (<1s) from IP: ${clientIp}`);
       return res.status(200).json({
         success: true,
-        message: "Thank you for contacting EcoCare!",
+        message: "Thank you for contacting Ecocare!",
       });
     }
 
@@ -223,7 +223,7 @@ module.exports = async function handler(req, res) {
       `📋 *Subject:* ${subject}\n\n` +
       `💬 *Message:*\n${message}\n` +
       `--------------------------------\n` +
-      `_Sent from EcoCare Ghana Website_`
+      `_Sent from Ecocare Ghana Website_`
     );
     const whatsappUrl = `https://wa.me/233249014253?text=${waText}`;
     const whatsappUrl2 = `https://wa.me/233243807100?text=${waText}`;

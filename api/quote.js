@@ -1,5 +1,5 @@
 /**
- * EcoCare Cleaning Services Limited — Vercel Serverless Function: Quote & Booking Calculator
+ * Ecocare Cleaning Services Limited — Vercel Serverless Function: Quote & Booking Calculator
  * Route: POST /api/quote
  * Validates incoming quote/booking request, logs submission, dispatches notification, and provides WhatsApp follow-up.
  */
@@ -65,11 +65,11 @@ async function dispatchEmail(payload) {
     return { sent: false, reason: "No RESEND_API_KEY configured in environment" };
   }
 
-  const notificationEmail = process.env.NOTIFICATION_EMAIL || "ecocaregh1on1@gmail.com";
+  const notificationEmails = process.env.NOTIFICATION_EMAIL ? process.env.NOTIFICATION_EMAIL.split(",").map(e => e.trim()) : ["ecocaregh1on1@gmail.com", "nanaacquahconnections@yahoo.com"];
   const postData = JSON.stringify({
-    from: "EcoCare Estimate Calculator <onboarding@resend.dev>",
-    to: [notificationEmail],
-    subject: `New EcoCare Quote Request: ${payload.service} (${payload.name})`,
+    from: "Ecocare Estimate Calculator <onboarding@resend.dev>",
+    to: notificationEmails,
+    subject: `New Ecocare Quote Request: ${payload.service} (${payload.name})`,
     html: `
       <h2>New Quote & Estimate Request Received</h2>
       <p><strong>Customer Name:</strong> ${payload.name}</p>
@@ -161,7 +161,7 @@ module.exports = async function handler(req, res) {
       console.warn(`[ECOCARE-SPAM-BLOCKED] Quote Honeypot triggered from IP: ${clientIp}`);
       return res.status(200).json({
         success: true,
-        message: "Thank you for requesting an estimate from EcoCare!",
+        message: "Thank you for requesting an estimate from Ecocare!",
       });
     }
 
@@ -170,7 +170,7 @@ module.exports = async function handler(req, res) {
       console.warn(`[ECOCARE-SPAM-BLOCKED] Rapid quote submission (<1s) from IP: ${clientIp}`);
       return res.status(200).json({
         success: true,
-        message: "Thank you for requesting an estimate from EcoCare!",
+        message: "Thank you for requesting an estimate from Ecocare!",
       });
     }
 
@@ -241,7 +241,7 @@ module.exports = async function handler(req, res) {
       `⏰ *Preferred Time:* ${preferredTime || "Flexible"}\n\n` +
       `📝 *Notes & Requirements:*\n${notes}\n` +
       `--------------------------------\n` +
-      `_Sent from EcoCare Ghana Website_`
+      `_Sent from Ecocare Ghana Website_`
     );
     const whatsappUrl = `https://wa.me/233249014253?text=${waText}`;
     const whatsappUrl2 = `https://wa.me/233243807100?text=${waText}`;

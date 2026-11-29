@@ -84,15 +84,14 @@ def copy_static_assets():
 
 
 def generate_production_routing_and_headers():
-    """Generates production-grade robots.txt, sitemap.xml, _redirects, and _headers."""
-    # 1. Production robots.txt: Allow search engine indexing with canonical sitemap
-    robots_content = """User-agent: *
-Allow: /
-
-# Canonical Sitemap
-Sitemap: https://ecocaregh.com/sitemap.xml
-"""
-    (DIST_PRODUCTION / "robots.txt").write_text(robots_content, encoding="utf-8")
+    """Generates production-grade robots.txt, sitemap.xml, llms.txt, _redirects, and _headers."""
+    # 1. Production robots.txt: Copy canonical robots.txt with search and AI engine directives
+    src_robots = ROOT / "robots.txt"
+    if src_robots.exists():
+        shutil.copy2(src_robots, DIST_PRODUCTION / "robots.txt")
+        print("✓ Copied canonical robots.txt with AI search crawler directives.")
+    else:
+        raise FileNotFoundError("Missing master robots.txt in repository root!")
 
     # 2. Production sitemap.xml: Copy master sitemap
     src_sitemap = ROOT / "sitemap.xml"
@@ -102,12 +101,27 @@ Sitemap: https://ecocaregh.com/sitemap.xml
     else:
         raise FileNotFoundError("Missing master sitemap.xml in repository root!")
 
-    # 3. Production _headers: Standard security headers + asset caching (NO noindex)
+    # 3. AI Search Grounding Files: llms.txt and llms-full.txt
+    for llm_file in ["llms.txt", "llms-full.txt"]:
+        src_llm = ROOT / llm_file
+        if src_llm.exists():
+            shutil.copy2(src_llm, DIST_PRODUCTION / llm_file)
+            print(f"✓ Copied AI search grounding asset: {llm_file}")
+
+    # 4. Production _headers: Standard security headers + asset caching (NO noindex)
     headers_content = """/*
   X-Frame-Options: DENY
   X-XSS-Protection: 1; mode=block
   X-Content-Type-Options: nosniff
   Referrer-Policy: strict-origin-when-cross-origin
+
+/llms.txt
+  Content-Type: text/plain; charset=utf-8
+  Cache-Control: public, max-age=86400
+
+/llms-full.txt
+  Content-Type: text/plain; charset=utf-8
+  Cache-Control: public, max-age=86400
 
 /img/*
   Cache-Control: public, max-age=2592000, immutable
@@ -126,7 +140,7 @@ Sitemap: https://ecocaregh.com/sitemap.xml
 """
     (DIST_PRODUCTION / "_headers").write_text(headers_content, encoding="utf-8")
 
-    # 4. Production _redirects: Copy master _redirects directly
+    # 5. Production _redirects: Copy master _redirects directly
     src_redirects = ROOT / "_redirects"
     if src_redirects.exists():
         shutil.copy2(src_redirects, DIST_PRODUCTION / "_redirects")
@@ -143,12 +157,10 @@ def verify_production_build():
         if (DIST_PRODUCTION / bad).exists():
             raise AssertionError(f"Security error: unapproved file {bad} found in production build!")
 
-    # Ensure robots.txt allows indexing
+    # Ensure robots.txt allows search engine indexing
     robots = (DIST_PRODUCTION / "robots.txt").read_text(encoding="utf-8")
-    if "Disallow: /" in robots:
-        raise AssertionError("Production robots.txt must not contain Disallow: /")
-    if "Allow: /" not in robots:
-        raise AssertionError("Production robots.txt must contain Allow: /")
+    if not re.search(r"User-agent:\s*\*\s*\nAllow:\s*/", robots):
+        raise AssertionError("Production robots.txt must contain User-agent: * followed by Allow: /")
 
     # Ensure _headers does NOT have noindex
     headers = (DIST_PRODUCTION / "_headers").read_text(encoding="utf-8")
@@ -159,6 +171,12 @@ def verify_production_build():
     sitemap = (DIST_PRODUCTION / "sitemap.xml").read_text(encoding="utf-8")
     if "<loc>https://ecocaregh.com/</loc>" not in sitemap:
         raise AssertionError("Production sitemap.xml missing root canonical URL!")
+
+    # Ensure AI search grounding files exist
+    if not (DIST_PRODUCTION / "llms.txt").exists():
+        raise AssertionError("Production build missing llms.txt!")
+    if not (DIST_PRODUCTION / "llms-full.txt").exists():
+        raise AssertionError("Production build missing llms-full.txt!")
 
     # Ensure forms are intact in HTML
     contact_html = (DIST_PRODUCTION / "contact.html").read_text(encoding="utf-8")
