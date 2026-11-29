@@ -1,5 +1,5 @@
 /**
- * EcoCare Cleaning Services Limited — Client-Side Controller
+ * Ecocare Cleaning Services Limited — Client-Side Controller
  * Handles native Netlify Forms validation, spam protection, asynchronous submission,
  * accessible feedback alerts, and instant WhatsApp dispatch integration.
  */
@@ -192,7 +192,7 @@
       submitBtn.prop("disabled", true).html('<i class="fas fa-spinner fa-spin mr-1"></i> Submitting Request...');
       responseBox.html(
         '<div class="alert alert-info" role="alert" style="border-radius:4px; padding:10px 14px;">' +
-        '<i class="fas fa-info-circle mr-1"></i> Submitting your inquiry to EcoCare dispatch...' +
+        '<i class="fas fa-info-circle mr-1"></i> Submitting your inquiry to Ecocare dispatch...' +
         '</div>'
       );
 
@@ -242,7 +242,7 @@
           waLines.push(messageVal);
         }
         waLines.push("--------------------------------");
-        waLines.push("_Sent from EcoCare Ghana Website_");
+        waLines.push("_Sent from Ecocare Ghana Website_");
       } else {
         waLines.push("✨ *NEW ECOCARE INQUIRY* ✨");
         waLines.push("--------------------------------");
@@ -254,7 +254,7 @@
         waLines.push("💬 *Message Details:*");
         waLines.push(messageVal);
         waLines.push("--------------------------------");
-        waLines.push("_Sent from EcoCare Ghana Website_");
+        waLines.push("_Sent from Ecocare Ghana Website_");
       }
 
       var waMessageStr = waLines.join("\n");
@@ -294,13 +294,13 @@
               '</div>' +
               '<div>' +
                 '<h5 class="mb-0 font-weight-bold" style="color:#155724; font-size:17px;">Booking &amp; Estimate Successfully Submitted!</h5>' +
-                '<p class="mb-0 text-muted" style="font-size:12.5px;">EcoCare Dispatch Desk &bull; Achimota Mile 7, Accra</p>' +
+                '<p class="mb-0 text-muted" style="font-size:12.5px;">Ecocare Dispatch Desk &bull; Achimota Mile 7, Accra</p>' +
               '</div>' +
             '</div>' +
 
             '<div class="alert alert-light border d-flex align-items-center p-2 mb-3" style="background:#f8fdf9; border-color:#c3e6cb !important; font-size:13px; color:#155724;">' +
               '<i class="far fa-envelope-open mr-2 text-success fa-lg"></i>' +
-              '<span><strong>Email Notification Dispatched:</strong> A copy has been delivered to <strong>ecocaregh1on1@gmail.com</strong>.</span>' +
+              '<span><strong>Email Notification Dispatched:</strong> A copy has been delivered to <strong>ecocaregh1on1@gmail.com / nanaacquahconnections@yahoo.com</strong>.</span>' +
             '</div>' +
 
             '<div class="mb-3">' +
@@ -356,7 +356,7 @@
         responseBox.html(
           '<div class="alert alert-warning p-3 mt-3" role="alert" style="border-radius:8px; border:1.5px solid #ffc107; text-align:left;">' +
             '<p class="mb-2 font-weight-bold" style="color:#856404;"><i class="fas fa-exclamation-triangle mr-1"></i> Notice: ' + (errMsg || "We could not connect to the automated mail server.") + '</p>' +
-            '<p class="mb-2" style="font-size:13px; color:#664d03;">Your booking details are ready! You can send them directly to EcoCare via WhatsApp or phone for immediate confirmation:</p>' +
+            '<p class="mb-2" style="font-size:13px; color:#664d03;">Your booking details are ready! You can send them directly to Ecocare via WhatsApp or phone for immediate confirmation:</p>' +
             '<div class="d-flex flex-wrap align-items-center mt-2">' +
               '<a href="' + waUrl1 + '" target="_blank" rel="noopener noreferrer" class="btn btn-sm mr-2 mb-2 font-weight-bold text-white shadow-sm" style="background:#25d366; padding:8px 16px; border-radius:6px; font-size:13px; display:inline-flex; align-items:center;">' +
                 '<i class="fab fa-whatsapp mr-1 fa-lg"></i> Send on WhatsApp Line 1 (+233 24 901 4253)' +
@@ -370,8 +370,8 @@
               '<a href="tel:+233243807100" class="btn btn-sm btn-outline-dark mr-2 mb-2 font-weight-bold" style="padding:8px 14px; font-size:13px; display:inline-flex; align-items:center;">' +
                 '<i class="fas fa-phone mr-1"></i> Call +233 24 380 7100' +
               '</a>' +
-              '<a href="mailto:ecocaregh1on1@gmail.com?subject=EcoCare%20Booking%20Request" class="btn btn-sm btn-outline-secondary mb-2 font-weight-bold" style="padding:8px 14px; font-size:13px; display:inline-flex; align-items:center;">' +
-                '<i class="far fa-envelope mr-1"></i> Email: ecocaregh1on1@gmail.com' +
+              '<a href="mailto:ecocaregh1on1@gmail.com / nanaacquahconnections@yahoo.com?subject=Ecocare%20Booking%20Request" class="btn btn-sm btn-outline-secondary mb-2 font-weight-bold" style="padding:8px 14px; font-size:13px; display:inline-flex; align-items:center;">' +
+                '<i class="far fa-envelope mr-1"></i> Email: ecocaregh1on1@gmail.com / nanaacquahconnections@yahoo.com' +
               '</a>' +
             '</div>' +
           '</div>'
@@ -456,7 +456,7 @@
       return false;
     });
 
-    // 6. EcoCare Hero Video Background Controller & Mobile Autoplay Assurance
+    // 6. Ecocare Hero Video Background Controller & Mobile Autoplay Assurance
     var heroVideo = document.getElementById("hero-bg-video");
     if (heroVideo) {
       // Ensure strict mobile autoplay policy compliance
@@ -490,7 +490,7 @@
       });
     }
 
-    // 7. EcoCare Mobile Navigation Drawer Controller (Full-Screen & Body Lock)
+    // 7. Ecocare Mobile Navigation Drawer Controller (Full-Screen & Body Lock)
     var drawerOpen = false;
     var drawerReveal = null;
     var drawerNav = null;
@@ -615,7 +615,7 @@
       }
     })();
 
-    // 12. EcoCare Universal Media Lightbox & Video Modal
+    // 12. Ecocare Universal Media Lightbox & Video Modal
     (function () {
       var modalBackdrop = $(
         '<div id="ecocare-media-modal" class="ecocare-media-modal-backdrop" role="dialog" aria-modal="true" aria-hidden="true">' +
@@ -629,7 +629,7 @@
         '      <img id="ecocare-modal-img" src="" alt="Full view" style="display:none;">' +
         '    </div>' +
         '    <div class="ecocare-media-modal-footer">' +
-        '      <div id="ecocare-modal-caption">EcoCare Ghana Field Operations</div>' +
+        '      <div id="ecocare-modal-caption">Ecocare Ghana Field Operations</div>' +
         '    </div>' +
         '  </div>' +
         '</div>'
@@ -642,7 +642,7 @@
       var modalCaption = modalBackdrop.find("#ecocare-modal-caption");
 
       function openMediaModal(type, src, title, caption) {
-        modalTitle.text(title || "EcoCare Field Showcase");
+        modalTitle.text(title || "Ecocare Field Showcase");
         modalCaption.text(caption || "Authentic field operations across Greater Accra.");
 
         if (type === "video") {
@@ -660,7 +660,7 @@
           modalVideo.hide().attr("src", "");
           var videoEl = modalVideo[0];
           if (videoEl) videoEl.pause();
-          modalImg.show().attr("src", src).attr("alt", title || "EcoCare Project");
+          modalImg.show().attr("src", src).attr("alt", title || "Ecocare Project");
         }
 
         modalBackdrop.addClass("is-active").attr("aria-hidden", "false");

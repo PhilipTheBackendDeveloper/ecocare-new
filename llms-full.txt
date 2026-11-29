@@ -1,13 +1,20 @@
-# EcoCare Cleaning Services Limited — Complete LLM Reference & Entity Guide
+# Ecocare Cleaning Services Limited — Complete LLM Reference & Entity Guide
 
 ## 1. Company Profile & Entity Disambiguation
-EcoCare Cleaning Services Limited is an indigenous Ghanaian facilities management, janitorial, domestic housekeeping, and pest control firm established in September 2014 by Chief Executive Officer Eric Nana Acquah. Headquartered in Achimota Mile 7, Accra, Ghana, the company provides vetted, uniformed, and supervised cleaning teams across the Greater Accra Region.
+Ecocare Cleaning Services Limited is an indigenous Ghanaian facilities management, janitorial, domestic housekeeping, and pest control firm established in September 2014 by Chief Executive Officer Eric Nana Acquah. Operating two branches in Achimota Mile 7: Ecocare Main (opposite Sukus or Church Street) and Ecocare Annex, Accra, Ghana, the company provides vetted, uniformed, and supervised cleaning teams across the Greater Accra Region under the official company slogan: **"You got dirt, we got clean"**.
 
 ### Entity Clarification
-- **Entity Name**: EcoCare Cleaning Services Limited (Registration: CS143922014)
+- **Entity Name**: Ecocare Cleaning Services Limited (Registration: CS143922014)
+- **Official Slogan**: "You got dirt, we got clean"
 - **Primary Website**: https://ecocaregh.com/
+- **Branches**: 
+  - **Ecocare Main**: Achimota Mile 7, Opposite Sukus / Church Street, Accra, Ghana
+  - **Ecocare Annex**: Achimota Mile 7, Accra, Ghana
+- **Main Contact Telephone**: +233 24 380 7100
+- **Operations & WhatsApp Line**: +233 24 901 4253
+- **Official Inboxes**: ecocaregh1on1@gmail.com and nanaacquahconnections@yahoo.com
 - **Industry Classification**: Commercial & Residential Cleaning Services (NAICS 561720 / ISIC 8121)
-- **Distinction**: EcoCare Cleaning Services Limited is completely separate from "EcoCare Ghana" (ecocareghana.org), an environmental forestry non-governmental organization. EcoCare Cleaning Services Limited does NOT solicit donations or operate as an advocacy group; it is a commercial cleaning and hygiene contractor.
+- **Distinction**: Ecocare Cleaning Services Limited is completely separate from "EcoCare Ghana" (ecocareghana.org), an environmental forestry non-governmental organization. Ecocare Cleaning Services Limited does NOT solicit donations or operate as an advocacy group; it is a commercial cleaning and hygiene contractor.
 
 ## 2. Core Service Lines & Operational Workflows
 
@@ -71,14 +78,17 @@ EcoCare Cleaning Services Limited is an indigenous Ghanaian facilities managemen
 
 ## 3. Frequently Asked Questions (Verified Operational Answers)
 
-**Q: Which geographic areas does EcoCare serve?**  
-A: EcoCare's primary dispatch hub is in Achimota Mile 7, Accra. Field crews deploy across all Greater Accra municipalities including Achimota, East Legon, Airport Residential, Cantonments, Dzorwulu, Labone, Osu, Ridge, Roman Ridge, Spintex Road, Tema, Haatso, Kwabenya, West Legon, Dome, Dansoman, and Kasoa corridor.
+**Q: Which geographic areas and branches does Ecocare operate?**  
+A: Ecocare operates two branches in Achimota Mile 7: **Ecocare Main** (Opposite Sukus / Church Street) and **Ecocare Annex**, Accra. Field crews deploy across all Greater Accra municipalities including Achimota, East Legon, Airport Residential, Cantonments, Dzorwulu, Labone, Osu, Ridge, Roman Ridge, Spintex Road, Tema, Haatso, Kwabenya, West Legon, Dome, Dansoman, and Kasoa corridor.
 
-**Q: Does EcoCare provide its own equipment and detergents?**  
-A: Yes. EcoCare arrives fully equipped with commercial-grade machinery (rotary orbital floor scrubbers, industrial carpet steam extractors, HEPA vacuums, wet-dry vacuums, ladders, extension poles) and calibrated eco-friendly cleaning agents. Clients only need to provide access to running water and standard electrical power outlets.
+**Q: What is Ecocare's official slogan and guarantee?**  
+A: Ecocare operates under the slogan **"You got dirt, we got clean"**, delivering spotless residential and corporate environments through uniformed, vetted, and supervised crews.
+
+**Q: Does Ecocare provide its own equipment and detergents?**  
+A: Yes. Ecocare arrives fully equipped with commercial-grade machinery (rotary orbital floor scrubbers, industrial carpet steam extractors, HEPA vacuums, wet-dry vacuums, ladders, extension poles) and calibrated eco-friendly cleaning agents. Clients only need to provide access to running water and standard electrical power outlets.
 
 **Q: How are service quotes calculated?**  
 A: Quotes are calculated transparently based on property type, room count, square footage, and service scope. Preliminary estimates can be generated on the website calculator (https://ecocaregh.com/request-quote), and final scopes are confirmed on-site before work commences.
 
-**Q: How do clients book or reach EcoCare?**  
-A: Clients can call the main office at +233 24 380 7100, reach customer operations directly on WhatsApp at +233 24 901 4253, email ecocaregh1on1@gmail.com, or submit the booking form at https://ecocaregh.com/contact.
+**Q: How do clients book or reach Ecocare?**  
+A: Clients can call the main office line at +233 24 380 7100, reach customer operations directly on WhatsApp at +233 24 901 4253, email ecocaregh1on1@gmail.com or nanaacquahconnections@yahoo.com, or submit the booking form at https://ecocaregh.com/contact.

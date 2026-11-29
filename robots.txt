@@ -1,5 +1,5 @@
 # ==============================================================================
-# EcoCare Cleaning Services Limited — Production robots.txt
+# Ecocare Cleaning Services Limited — Production robots.txt
 # Primary Canonical Domain: https://ecocaregh.com/
 # Entity: Commercial & Residential Cleaning Services | Greater Accra, Ghana
 # ==============================================================================
